@@ -1,0 +1,34 @@
+{
+  "name": "opencode-openai-instructions-bridge",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that writes top-level OpenAI Responses instructions for custom OpenAI-compatible gateways.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "openai",
+    "responses",
+    "gateway",
+    "oauth"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rxho/opencode-openai-instructions-bridge.git"
+  },
+  "homepage": "https://github.com/rxho/opencode-openai-instructions-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/rxho/opencode-openai-instructions-bridge/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
